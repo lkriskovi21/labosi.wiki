@@ -1,0 +1,8 @@
+
+**Identifikator**| F-16
+-|-
+**Zahtjev**|Sustav će omogućiti evidentiranje bodova koje su studenti ostvarili kroz aktualni semestar.
+**Obrazloženje**|Evidencija ostvarenih bodova omogućuje nastavnicima uvid u kontinuirani rad svakog studenta. Omogućuje im unos bodova te odabir kategorije pod koju su uneseni bodovi ovisno o načinu na koji su bodovi ostvareni. Uvid ocjena bitan je za pripremu usmenog ispitivanja pojedinog studenta tako da nastavnik zna koje gradivo je student usvojio, a koja nije. Uvid u bodove svih studenata pomaže nositelju predmeta vidjeti opći prosjek ocjena svih studenata koji su taj predmet pohađali naredni semestar te na temelju toga može prilagoditi težinu predmeta studentima i po svojoj procjeni omogućiti studentima više materijala ili vremena za buduće projekte. Evidentiranje bodova također je važno kako bi nastavnik pri zaključivanju ocjena imao bolji uvid rada kroz cijeli semestar za svakog studenta. Ukoliko nastavnik želi upisati dodatne podove, primjerice iz aktivnosti, koji se ne mogu upisivati automatski kao nakon riješenog kolokvija, mora imati mogućnost ručnog unosa bodova za svakog studenta.
+**Način provjere**|Testiranje zahtjeva omogućit će se na način da, nakon prijave u sustav, profesor predmeta pokuša unijeti bodove korisniku domene fakulteta koji je prijavljen kao student u sustavu. Profesor mora biti u mogućnosti studentu unijeti bodove pod željenu kategoriju bodovanja, imati pregled svih do sad ostvarenih bodova studenata te raditi izmjene nad upisanim bodovima u programu.
+**Prioritet[1-5]**|1
+**Izvor/Porijeklo**| Zahtjev je podnesen od strane nositelja predmeta.
